@@ -1,8 +1,8 @@
 # Website Manajemen Ekstrakurikuler SMK Cibitung 1
 
 Website sekolah untuk membantu siswa mengenal dan mendaftar kegiatan ekstrakurikuler. Website juga menyediakan informasi berita, galeri kegiatan, profil sekolah, dan kontak.
-
-Proyek ini dibuat sebagai proyek sekolah menggunakan PHP dan MySQL/MariaDB dengan XAMPP.
+ 
+Proyek ini dibuat sebagai proyek SAS (ASESMEN AKHIR SEMESTER) sekolah menggunakan PHP dan MySQL dengan XAMPP.
 
 ## Fitur
 
@@ -21,7 +21,7 @@ Proyek ini dibuat sebagai proyek sekolah menggunakan PHP dan MySQL/MariaDB denga
 - CSS3
 - Bootstrap 5
 - PHP
-- MySQL atau MariaDB
+- MySQL
 - XAMPP
 - MySQLi dengan prepared statement
 
@@ -30,7 +30,7 @@ Proyek ini dibuat sebagai proyek sekolah menggunakan PHP dan MySQL/MariaDB denga
 Contoh susunan folder yang digunakan:
 
 ```text
-ekskul-smk/
+EKSIS/
 ├── index.php
 ├── ekstrakurikuler.php
 ├── detail-ekskul.php
@@ -76,15 +76,8 @@ File database berada di `database/db_ekstrakurikuler.sql`. Tabel utamanya:
 
 Data pendaftaran terhubung ke ekskul melalui kolom `id_ekskul`. Satu siswa dapat mendaftar ke lebih dari satu ekskul. Data ekskul di file SQL adalah data awal dan dapat disesuaikan melalui phpMyAdmin.
 
-## Catatan Keamanan
-
-- Gunakan prepared statement saat menyimpan data dari form.
-- Simpan password admin menggunakan `password_hash()`; jangan simpan password dalam bentuk teks biasa.
-- Jangan unggah password database atau data pribadi siswa ke repository publik.
-- Sebelum dipakai sungguhan, ubah pengaturan akun database sesuai lingkungan yang digunakan.
-
 ## Pengembangan
 
-Proyek ini merupakan proyek sekolah dan dapat dikembangkan lebih lanjut sesuai kebutuhan SMK Cibitung 1. Data seperti jadwal, pembina, foto, berita, galeri, serta informasi kontak perlu disesuaikan dengan data resmi sekolah.
+Proyek ini merupakan proyek (SAS) sekolah dan dapat dikembangkan lebih lanjut sesuai kebutuhan SMK Cibitung 1.
 
 
